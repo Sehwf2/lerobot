@@ -170,8 +170,18 @@ outputs/
 # not meant to be committed — see examples/libero/eval_pi05_base.sh)
 vla_models/
 vla_models
-vla_benchmarks/
-vla_benchmarks
+# vla_benchmarks: ignore everything except our own experiment code
+vla_benchmarks/*
+!vla_benchmarks/focus_entropy/
+!vla_benchmarks/quant_scripts/
+!vla_benchmarks/actioncache/
+!vla_benchmarks/adaptive_step/
+!vla_benchmarks/token_prune/
+!vla_benchmarks/nsight/
+vla_benchmarks/nsight/reports/
+vla_benchmarks/**/*.pt
+vla_benchmarks/**/*.sqlite*
+vla_benchmarks/**/*.log
 benchmark/
 eval_logs/
 
